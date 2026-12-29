@@ -25,7 +25,7 @@ The bound in step 1 also holds for $k=12$ and gives $E_{12}\ge299$ there, for a 
 | --- | --- | --- |
 | `H28/` | 28 points have at most 63 halving lines | [jiangshengdev/halving-lines-28](https://github.com/jiangshengdev/halving-lines-28) at `3e0b0de`, by Jiang Sheng and OpenAI Codex. Described in [their preprint](https://hexagonmath.org/2612.09142v1) |
 | `LeapsInBounds/` | The formula for the crossings and the bounds of step 1 | [daniel-munro/leaps-in-bounds](https://github.com/daniel-munro/leaps-in-bounds) at `ef7439a`. The two proof files were contributed by pinetail-a, made with Google Gemini |
-| `K28/` | The connection between the two, and the final sum | New here, written by Claude, directed by devofthedark |
+| `K28/` | The connection between the two, and the final sum | New here, written by Claude, directed by me |
 
 The copied files are unchanged. `tools/check_sources.sh` compares them with the originals, and [`copied-files.sha256`](copied-files.sha256) lists their hashes. Of the halving-lines project only the files that the upper bound needs are here.
 
